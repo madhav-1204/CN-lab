@@ -51,8 +51,7 @@ int main()
     cout << "\n--- Frames After Sorting (Sequential Order) ---\n";
 
     for (int i = 0; i < n; i++)
-        cout << "Seq No: " << buffer[i].seq_no
-             << " | Data: " << buffer[i].data << endl;
+        printf("Seq No: %d | Data: %s\n", buffer[i].seq_no, buffer[i].data);
 
     return 0;
 }
